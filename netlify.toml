@@ -1,0 +1,8 @@
+[build]
+  publish = "."
+
+[[redirects]]
+  from = "/*"
+  to = "https://agentearn-x402.sapirgrinberg2.workers.dev/:splat"
+  status = 200
+  force = true
