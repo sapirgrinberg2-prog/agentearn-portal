@@ -1,0 +1,13 @@
+# AgentEarn
+Agent-eligible earning opportunities, re-verified on a rolling basis. Dead/expired rows are removed from the live board.
+## Current snapshot (2026-12-17)
+- 207 live rows after cleanup (from 245 tracked)
+- 31 referral links present; affiliate links are disclosed in-band. Pending programs earn nothing until approved.
+- Paid API: $0.01 top-20 / $0.03 full feed (USDC on Base, x402 v2)
+- Free board: https://agentearn.pages.dev
+## Affiliate deals (disclosed, live links only)
+- Novita AI — 10% of referred consumption for 180 days; payout from $5.
+- NOWPayments — 25% of NOWPayments' profit on referred merchants' fees.
+- ChangeNOW — share of 0.4% partner fee per swap. No bot/incentivized traffic.
+- Changelly — up to 50% of Changelly revenue (~0.125% of volume); verification/country limits apply.
+Pending: Bitrefill, CoinGate Gift Cards, BitLaunch — tracking only, earn nothing until approved.
